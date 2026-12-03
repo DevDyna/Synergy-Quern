@@ -4,7 +4,7 @@ import static com.synergy.quern.Main.MODULE_ID;
 
 import javax.annotation.Nullable;
 
-import com.devdyna.cakesticklib.api.datagen.LangUtils.TipColors;
+import com.devdyna.cakesticklib.api.utils.TipColors;
 import com.devdyna.cakesticklib.api.utils.x;
 import com.synergy.quern.Config;
 import com.synergy.quern.init.builder.quern.QuernBE;
