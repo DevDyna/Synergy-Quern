@@ -3,7 +3,7 @@ package com.synergy.quern.datagen.client;
 import static com.synergy.quern.Main.MODULE_ID;
 
 import com.devdyna.cakesticklib.api.datagen.LangGenerators;
-
+import com.devdyna.cakesticklib.api.utils.x;
 import com.synergy.quern.init.types.zBlocks;
 import com.synergy.quern.init.types.zItems;
 
@@ -21,7 +21,7 @@ public class DataLang extends LanguageProvider implements LangGenerators {
 
                 addBlock(zBlocks.QUERN, "Quern");
 
-                zItems.zItem.getEntries().forEach(i -> addItem(i, named(i)));
+                zItems.zItem.getEntries().forEach(i -> addItem(i, x.display(i)));
 
                 advKey("quern", "It spin!", "Craft a quern to process resources into dusts");
 
