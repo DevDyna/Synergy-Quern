@@ -4,7 +4,7 @@ import static com.synergy.quern.Main.MODULE_ID;
 
 import javax.annotation.Nullable;
 
-import com.devdyna.cakesticklib.api.datagen.LangUtils.TipColors;
+import com.devdyna.cakesticklib.api.utils.TipColors;
 import com.devdyna.cakesticklib.api.utils.x;
 import com.synergy.quern.Config;
 import com.synergy.quern.init.builder.quern.QuernBE;
@@ -51,7 +51,7 @@ public class QuernSpeedProvider {
       var speed = v.orElse(0d);
 
       var color = (speed >= Config.MAX_QUERN_SPEED.get() || speed <= 0)
-          ? TipColors.Modifiers.NEUTRAL
+          ? TipColors.LIGHT_BLUE
           : (a.getBlockState().getValue(QuernBlock.ENABLED)
               ? TipColors.Modifiers.POSITIVE
               : TipColors.Modifiers.NEGATIVE);
