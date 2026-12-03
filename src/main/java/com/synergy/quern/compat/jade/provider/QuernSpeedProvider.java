@@ -51,7 +51,7 @@ public class QuernSpeedProvider {
       var speed = v.orElse(0d);
 
       var color = (speed >= Config.MAX_QUERN_SPEED.get() || speed <= 0)
-          ? TipColors.Modifiers.NEUTRAL
+          ? TipColors.LIGHT_BLUE
           : (a.getBlockState().getValue(QuernBlock.ENABLED)
               ? TipColors.Modifiers.POSITIVE
               : TipColors.Modifiers.NEGATIVE);
